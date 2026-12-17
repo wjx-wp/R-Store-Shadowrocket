@@ -5,6 +5,5 @@
 # upstream: Rule/Surge/Adblock/App/Z/支付宝/alipay.sgmodule
 
 [Rule]
-DOMAIN, amdc-sibling.alipay.com.cn, REJECT
 DOMAIN, mobiledc.stable.alipay.net, REJECT
 DOMAIN-KEYWORD, loggw.alipay.com, REJECT
