@@ -7,6 +7,5 @@
 # Enable only the App modules you need. Requires HTTPS MITM for URL Rewrite / Map Local.
 
 [Rule]
-DOMAIN, amdc-sibling.alipay.com.cn, REJECT
 DOMAIN, mobiledc.stable.alipay.net, REJECT
 DOMAIN-KEYWORD, loggw.alipay.com, REJECT

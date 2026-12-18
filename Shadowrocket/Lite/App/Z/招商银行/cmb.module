@@ -7,4 +7,5 @@
 [Rule]
 DOMAIN, log.cmbchina.com, REJECT
 DOMAIN, mbads.paas.cmbchina.com, REJECT
+DOMAIN, sodefaultwordapi.paas.cmbchina.com, REJECT
 DOMAIN, yl.zh.cmbchina.com, REJECT
