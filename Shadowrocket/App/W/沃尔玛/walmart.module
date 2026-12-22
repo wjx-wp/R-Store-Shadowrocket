@@ -8,6 +8,7 @@
 
 [URL Rewrite]
 ^https?:\/\/api-hyper\.walmartmobile\.cn\/search\/ad\/all - reject
+^https?:\/\/api-hyper\.walmartmobile\.cn\/social-web\/app\/upgrade\/get - reject
 
 [MITM]
 hostname = %APPEND% api-hyper.walmartmobile.cn
